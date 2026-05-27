@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE squad SYSTEM "squad.dtd">
+<squad id="Dark Undertaker">
+	<name>Nome do Seu Cla</name>
+	<email>seuemail@email.com</email>
+	<web>www.seusite.com</web>
+	<picture>squad</picture>
+	<title>Sua Unidade</title>
+	<member id="76561198066958209">
+		<name>Seu Nick no Jogo</name>
+		<email>seuemail@email.com</email>
+		<icq>000000</icq>
+		<remark>Recruta</remark>
+	</member>
+</squad>
